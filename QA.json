@@ -1,0 +1,16 @@
+{
+	"id": "f02d828e-0234-4183-9506-26fbd00183c9",
+	"name": "QA",
+	"values": [
+		{
+			"key": "baseUrl",
+			"value": "https://jsonplaceholder.typicode.com",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"color": 60,
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2026-11-12T21:06:07.420Z",
+	"_postman_exported_using": "Postman/12.36.3"
+}

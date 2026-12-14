@@ -1,0 +1,41 @@
+[
+    {
+        "userId": 1,
+        "nombreEsperado": "Leanne Graham",
+        "emailEsperado": "Sincere@april.biz",
+        "ciudadEsperada" : "Bogota",
+        "usernameEsperado" : "Leanne"
+
+    },
+    {
+        "userId": 2,
+        "nombreEsperado": "Ervin Howell",
+        "emailEsperado": "Shanna@melissa.tv",
+        "ciudadEsperada" : "Bogota",
+        "usernameEsperado" : "Ervin"
+
+    },
+    {
+        "userId": 3,
+        "nombreEsperado": "Clementine Bauch",
+        "emailEsperado": "Nathan@yesenia.net",
+        "ciudadEsperada" : "Bogota",
+        "usernameEsperado" : "Clemenentine"
+
+    },
+    {
+        "userId": 4,
+        "nombreEsperado": "Patricia Lebsack",
+        "emailEsperado": "Julianne.OConner@kory.org",
+        "ciudadEsperada" : "Bogota",
+        "usernameEsperado" : "Patricia"
+
+    },
+    {
+        "userId": 5,
+        "nombreEsperado": "Chelsey Dietrich",
+        "emailEsperado": "Accounts@cormier.com",
+        "ciudadEsperada" : "Bogota",
+        "usernameEsperado" : "Chelsey"
+    }
+]
